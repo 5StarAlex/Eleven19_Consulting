@@ -110,6 +110,39 @@ html{scroll-padding-top:180px}
   .brand{flex-basis:250px;width:250px;aspect-ratio:2/1}
 }
 
+/* Industries and selected experience */
+.industries-page-hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:520px;background:var(--navy-deep);color:#fff}
+.industries-page-hero>div{display:flex;flex-direction:column;justify-content:center;padding:70px var(--gutter)}
+.industries-page-hero h1{font-size:clamp(44px,4vw,68px);margin-bottom:24px}
+.industries-page-hero>div>p:last-child{max-width:720px;font-size:20px;line-height:1.7;color:#d9e3e7}
+.industries-page-hero figure{margin:0;min-width:0;overflow:hidden}
+.industries-page-hero img{width:100%;height:100%;object-fit:cover}
+.experience-section{background:#fff}
+.experience-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,120px);align-items:start;margin-bottom:52px}
+.experience-intro>p:last-child{font-size:18px;line-height:1.75;color:var(--muted);padding-top:14px}
+.experience-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bcc9ce;border-left:1px solid #bcc9ce}
+.experience-grid article{min-height:190px;padding:30px;border-right:1px solid #bcc9ce;border-bottom:1px solid #bcc9ce;display:flex;flex-direction:column;justify-content:space-between;background:var(--soft)}
+.experience-grid span{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dark)}
+.experience-grid h3{font-family:var(--serif);font-size:clamp(24px,2vw,32px);line-height:1.25;margin:28px 0 0}
+.experience-note{font-size:16px;color:var(--muted);margin:24px 0 0}
+.sector-detail{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(50px,8vw,130px);background:var(--cream)}
+.sector-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 38px}
+.sector-detail-grid article{border-top:1px solid #c9bfae;padding:24px 0}
+.sector-detail-grid h3{font-family:var(--serif);font-size:24px;margin-bottom:10px}
+.sector-detail-grid p{font-size:17px;line-height:1.7;color:var(--muted);margin:0}
+
+/* Final compact banner dimensions; anchor destinations meet its lower edge. */
+html{scroll-padding-top:124px}
+[id]{scroll-margin-top:124px}
+.site-header{height:124px;min-height:124px}
+.brand{flex-basis:230px;width:230px;aspect-ratio:2/1}
+@media(max-width:1100px) and (min-width:901px){
+  html{scroll-padding-top:112px}
+  [id]{scroll-margin-top:112px}
+  .site-header{height:112px;min-height:112px}
+  .brand{flex-basis:210px;width:210px}
+}
+
 /* Supplied full vector wordmark, reversed for the navy footer. */
 .footer-brand img{width:230px;height:auto;filter:grayscale(1) brightness(0) invert(1);opacity:.96}
 

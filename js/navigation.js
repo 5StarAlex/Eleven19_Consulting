@@ -3,14 +3,21 @@
   const nav = document.querySelector('.primary-nav');
   if (!toggle || !nav) return;
   const links = [...nav.querySelectorAll('[data-nav]')];
-  const page = location.pathname.toLowerCase().includes('services') ? 'services' : 'home';
+  const path = location.pathname.toLowerCase();
+  const page = path.includes('industries') ? 'industries' : path.includes('services') ? 'services' : 'home';
   const sections = page === 'home'
     ? [
         { id: 'home', nav: 'home' },
         { id: 'about', nav: 'about' },
         { id: 'expertise', nav: 'expertise' }
       ]
-    : [
+    : page === 'industries'
+      ? [
+          { id: 'industries-overview', nav: 'industries' },
+          { id: 'selected-experience', nav: 'industries' },
+          { id: 'sectors', nav: 'industries' }
+        ]
+      : [
         { id: 'capabilities', nav: 'expertise' },
         { id: 'industries', nav: 'industries' },
         { id: 'contact', nav: 'contact' }
@@ -27,7 +34,7 @@
 
   const keyFromHash = () => {
     const hash = location.hash.slice(1);
-    if (!hash) return page === 'home' ? 'home' : 'expertise';
+    if (!hash) return page === 'home' ? 'home' : page === 'industries' ? 'industries' : 'expertise';
     if (page === 'home' && hash === 'founder') return 'about';
     if (page === 'services' && ['partnerships', 'events', 'philanthropy', 'civic', 'nonprofit'].includes(hash)) return 'expertise';
     return sections.find(section => section.id === hash)?.nav;

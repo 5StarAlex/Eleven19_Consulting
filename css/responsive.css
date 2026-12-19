@@ -29,6 +29,34 @@
   .primary-nav{top:112px}
 }
 
+/* Final banner/anchor dimensions and Industries layouts. */
+@media(max-width:900px){
+  html{scroll-padding-top:104px}
+  [id]{scroll-margin-top:104px}
+  .site-header{height:104px;min-height:104px}
+  .brand{flex-basis:190px;width:190px}
+  .primary-nav{top:104px}
+  .industries-page-hero{grid-template-columns:1fr;min-height:auto}
+  .industries-page-hero>div{min-height:430px;padding:64px var(--gutter)}
+  .industries-page-hero figure{height:380px}
+  .experience-intro,.sector-detail{grid-template-columns:1fr;gap:30px}
+  .experience-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  html{scroll-padding-top:92px}
+  [id]{scroll-margin-top:92px}
+  :root{--header:92px}
+  .site-header{height:92px;min-height:92px}
+  .brand{flex-basis:160px;width:160px}
+  .primary-nav{top:92px}
+  .industries-page-hero>div{min-height:410px;padding:54px var(--gutter)}
+  .industries-page-hero h1{font-size:clamp(38px,10vw,48px)}
+  .industries-page-hero>div>p:last-child{font-size:18px}
+  .industries-page-hero figure{height:320px}
+  .experience-grid,.sector-detail-grid{grid-template-columns:1fr}
+  .experience-grid article{min-height:160px}
+}
+
 /* Accessible responsive proportions override earlier compact rules. */
 @media(max-width:900px){
   .site-header{height:112px;min-height:112px;padding-inline:clamp(20px,5vw,40px)}
