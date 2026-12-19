@@ -32,6 +32,15 @@
     });
   };
 
+  const scrollToHash = (behavior = 'auto') => {
+    const id = location.hash.slice(1);
+    const target = id && document.getElementById(id);
+    if (!target) return;
+    const headerHeight = document.querySelector('.site-header')?.getBoundingClientRect().height || 0;
+    const top = target.getBoundingClientRect().top + window.scrollY - headerHeight;
+    window.scrollTo({ top: Math.max(0, top), behavior });
+  };
+
   const keyFromHash = () => {
     const hash = location.hash.slice(1);
     if (!hash) return page === 'home' ? 'home' : page === 'industries' ? 'industries' : 'expertise';
@@ -51,10 +60,22 @@
   };
 
   setActive(keyFromHash() || sections[0].nav);
-  window.addEventListener('hashchange', () => setActive(keyFromHash() || sections[0].nav));
+  window.addEventListener('hashchange', () => {
+    setActive(keyFromHash() || sections[0].nav);
+    requestAnimationFrame(() => scrollToHash());
+  });
   window.addEventListener('popstate', () => setActive(keyFromHash() || sections[0].nav));
   window.addEventListener('scroll', updateFromScroll, { passive: true });
-  links.forEach(link => link.addEventListener('click', () => setActive(link.dataset.nav)));
+  window.addEventListener('load', () => requestAnimationFrame(() => requestAnimationFrame(() => scrollToHash())));
+  links.forEach(link => link.addEventListener('click', event => {
+    setActive(link.dataset.nav);
+    const url = new URL(link.href, location.href);
+    if (url.pathname === location.pathname && url.hash) {
+      event.preventDefault();
+      history.pushState(null, '', url.hash);
+      scrollToHash('smooth');
+    }
+  }));
   const close = () => { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); };
   toggle.addEventListener('click', () => {
     const open = toggle.getAttribute('aria-expanded') !== 'true';
