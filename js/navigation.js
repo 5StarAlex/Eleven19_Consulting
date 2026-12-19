@@ -2,6 +2,52 @@
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.querySelector('.primary-nav');
   if (!toggle || !nav) return;
+  const links = [...nav.querySelectorAll('[data-nav]')];
+  const page = location.pathname.toLowerCase().includes('services') ? 'services' : 'home';
+  const sections = page === 'home'
+    ? [
+        { id: 'home', nav: 'home' },
+        { id: 'about', nav: 'about' },
+        { id: 'expertise', nav: 'expertise' }
+      ]
+    : [
+        { id: 'capabilities', nav: 'expertise' },
+        { id: 'industries', nav: 'industries' },
+        { id: 'contact', nav: 'contact' }
+      ];
+
+  const setActive = key => {
+    links.forEach(link => {
+      const active = link.dataset.nav === key;
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+  };
+
+  const keyFromHash = () => {
+    const hash = location.hash.slice(1);
+    if (!hash) return page === 'home' ? 'home' : 'expertise';
+    if (page === 'home' && hash === 'founder') return 'about';
+    if (page === 'services' && ['partnerships', 'events', 'philanthropy', 'civic', 'nonprofit'].includes(hash)) return 'expertise';
+    return sections.find(section => section.id === hash)?.nav;
+  };
+
+  const updateFromScroll = () => {
+    const marker = window.scrollY + Math.min(window.innerHeight * .32, 260);
+    let current = sections[0].nav;
+    sections.forEach(section => {
+      const element = document.getElementById(section.id);
+      if (element && element.offsetTop <= marker) current = section.nav;
+    });
+    setActive(current);
+  };
+
+  setActive(keyFromHash() || sections[0].nav);
+  window.addEventListener('hashchange', () => setActive(keyFromHash() || sections[0].nav));
+  window.addEventListener('popstate', () => setActive(keyFromHash() || sections[0].nav));
+  window.addEventListener('scroll', updateFromScroll, { passive: true });
+  links.forEach(link => link.addEventListener('click', () => setActive(link.dataset.nav)));
   const close = () => { nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false'); };
   toggle.addEventListener('click', () => {
     const open = toggle.getAttribute('aria-expanded') !== 'true';
