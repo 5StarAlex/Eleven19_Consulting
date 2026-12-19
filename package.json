@@ -1,0 +1,22 @@
+{
+  "name": "eleven19-consulting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "serve .",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check js/main.js && node --check js/navigation.js && node --check js/contact.js && node --check api/contact.js"
+  },
+  "dependencies": {
+    "resend": "^6.6.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^0.1.83",
+    "pdfjs-dist": "^5.4.530",
+    "serve": "^14.2.5",
+    "vercel": "^50.1.6"
+  },
+  "engines": { "node": ">=20" }
+}

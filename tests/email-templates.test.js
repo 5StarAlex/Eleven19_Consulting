@@ -1,0 +1,4 @@
+import test from'node:test';import assert from'node:assert/strict';import{internalTemplate,confirmationTemplate}from'../lib/email-templates.js';
+const data={fullName:'A <b>Person</b>',organization:'Org',title:'VP',email:'a@example.com',phone:'555-123-4567',interest:'Partnerships',engagementType:'Retainer',timeline:'3 months',budget:'Not sure',projectDescription:'A <script>alert(1)</script> project.'};
+test('internal template escapes user content and includes plain text',()=>{const out=internalTemplate(data,'December 18, 2026');assert.match(out.html,/&lt;script&gt;/);assert.doesNotMatch(out.html,/<script>alert/);assert.match(out.text,/PROJECT DESCRIPTION/)});
+test('confirmation includes recipient and contact address',()=>{const out=confirmationTemplate(data);assert.match(out.html,/A &lt;b&gt;Person/);assert.match(out.text,/contact@eleven19.info/)});
