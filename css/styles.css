@@ -95,6 +95,21 @@ body{font-size:16px;line-height:1.6}
   .primary-nav .button{font-size:13px;padding:12px 16px}
 }
 
+/* New 2:1 brand artwork and sticky-header-safe anchor positioning. */
+html{scroll-padding-top:180px}
+[id]{scroll-margin-top:180px}
+.site-header{height:160px;min-height:160px}
+.brand{flex:0 0 300px;width:300px;height:auto;aspect-ratio:2/1;overflow:visible}
+.brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;object-position:left center}
+.footer-brand img{aspect-ratio:2/1;object-fit:contain;object-position:left center}
+
+@media(max-width:1100px) and (min-width:901px){
+  html{scroll-padding-top:154px}
+  [id]{scroll-margin-top:154px}
+  .site-header{height:136px;min-height:136px}
+  .brand{flex-basis:250px;width:250px;aspect-ratio:2/1}
+}
+
 /* Supplied full vector wordmark, reversed for the navy footer. */
 .footer-brand img{width:230px;height:auto;filter:grayscale(1) brightness(0) invert(1);opacity:.96}
 
@@ -133,4 +148,18 @@ body{font-size:18px;line-height:1.7}
   .primary-nav{gap:12px}
   .primary-nav>a:not(.button),.primary-nav .button{font-size:15px}
   .primary-nav .button{padding:12px 15px}
+}
+
+/* Final brand ratio and desktop anchor offsets. */
+html{scroll-padding-top:180px}
+[id]{scroll-margin-top:180px}
+.site-header{height:160px;min-height:160px}
+.brand{flex:0 0 300px;width:300px;height:auto;aspect-ratio:2/1}
+.brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain}
+.footer-brand img{aspect-ratio:2/1}
+@media(max-width:1100px) and (min-width:901px){
+  html{scroll-padding-top:154px}
+  [id]{scroll-margin-top:154px}
+  .site-header{height:136px;min-height:136px}
+  .brand{flex-basis:250px;width:250px;aspect-ratio:2/1}
 }
