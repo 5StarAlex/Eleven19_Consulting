@@ -57,6 +57,23 @@
   .experience-grid article{min-height:160px}
 }
 
+/* Compact production banner and matching anchor offsets. */
+@media(max-width:900px){
+  html{scroll-padding-top:92px}
+  [id]{scroll-margin-top:92px}
+  .site-header{height:92px;min-height:92px}
+  .brand{flex-basis:164px;width:164px}
+  .primary-nav{top:92px}
+}
+@media(max-width:640px){
+  html{scroll-padding-top:82px}
+  [id]{scroll-margin-top:82px}
+  :root{--header:82px}
+  .site-header{height:82px;min-height:82px}
+  .brand{flex-basis:142px;width:142px}
+  .primary-nav{top:82px}
+}
+
 /* Accessible responsive proportions override earlier compact rules. */
 @media(max-width:900px){
   .site-header{height:112px;min-height:112px;padding-inline:clamp(20px,5vw,40px)}

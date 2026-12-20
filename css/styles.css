@@ -124,6 +124,17 @@ html{scroll-padding-top:180px}
 .experience-grid article{min-height:190px;padding:30px;border-right:1px solid #bcc9ce;border-bottom:1px solid #bcc9ce;display:flex;flex-direction:column;justify-content:space-between;background:var(--soft)}
 .experience-grid span{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dark)}
 .experience-grid h3{font-family:var(--serif);font-size:clamp(24px,2vw,32px);line-height:1.25;margin:28px 0 0}
+.experience-mark{height:72px;display:flex;align-items:center;gap:12px;margin-bottom:34px;color:var(--navy);transition:transform .25s ease,color .25s ease}
+.experience-mark b{width:52px;height:52px;border:2px solid currentColor;display:grid;place-items:center;font-family:var(--serif);font-size:28px;font-weight:400;line-height:1}
+.experience-mark strong{font-size:22px;letter-spacing:.12em;line-height:1}
+.experience-grid article:hover .experience-mark{transform:translateY(-5px);color:var(--gold-dark)}
+.mark-afrotech{gap:0}.mark-afrotech strong,.mark-afrotech b{font-size:22px;letter-spacing:-.03em}.mark-afrotech b{width:auto;height:auto;border:0;background:var(--navy);color:#fff;padding:9px}.mark-afrotech strong{padding:9px;background:#e7b642;color:var(--navy)}
+.mark-naacp b{border-radius:50%;background:#f4cf39;color:#163f72;border-color:#163f72;font-family:var(--sans);font-weight:800}
+.mark-naacp strong{color:#163f72;font-weight:800;letter-spacing:.08em}
+.mark-truehomes{gap:0;font-size:24px}.mark-truehomes strong,.mark-truehomes b{font-size:24px;letter-spacing:-.05em}.mark-truehomes b{width:auto;height:auto;border:0;color:#d8792a;font-family:var(--sans);font-weight:700}
+.mark-cats b{border-radius:50%;border-color:#2b73a7;color:#2b73a7;font-family:var(--sans);font-weight:800}.mark-cats strong{color:#225b85;font-style:italic}
+.mark-housing b{background:var(--champagne);color:var(--navy);font-size:34px}
+@media(prefers-reduced-motion:reduce){.experience-mark{transition:none}.experience-grid article:hover .experience-mark{transform:none}}
 .experience-note{font-size:16px;color:var(--muted);margin:24px 0 0}
 .sector-detail{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(50px,8vw,130px);background:var(--cream)}
 .sector-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 38px}
@@ -141,6 +152,18 @@ html{scroll-padding-top:124px}
   [id]{scroll-margin-top:112px}
   .site-header{height:112px;min-height:112px}
   .brand{flex-basis:210px;width:210px}
+}
+
+/* Compact production banner. Anchor offsets intentionally match these heights. */
+html{scroll-padding-top:100px}
+[id]{scroll-margin-top:100px}
+.site-header{height:100px;min-height:100px}
+.brand{flex-basis:180px;width:180px;aspect-ratio:2/1}
+@media(max-width:1100px) and (min-width:901px){
+  html{scroll-padding-top:92px}
+  [id]{scroll-margin-top:92px}
+  .site-header{height:92px;min-height:92px}
+  .brand{flex-basis:164px;width:164px}
 }
 
 /* Supplied full vector wordmark, reversed for the navy footer. */
