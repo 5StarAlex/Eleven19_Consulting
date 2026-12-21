@@ -124,8 +124,9 @@ html{scroll-padding-top:180px}
 .industries-page-hero figure{margin:0;min-width:0;overflow:hidden}
 .industries-page-hero img{width:100%;height:100%;object-fit:cover}
 .experience-section{background:#fff}
-.experience-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,120px);align-items:start;margin-bottom:52px}
-.experience-intro>p:last-child{font-size:18px;line-height:1.75;color:var(--muted);padding-top:14px}
+.experience-intro{display:grid;grid-template-columns:1fr 1.05fr;gap:90px;align-items:start;margin-bottom:52px}
+.experience-intro h2{margin-bottom:0}
+.experience-intro>p:last-child{font-size:18px;line-height:1.75;color:var(--muted);padding-top:42px;margin-bottom:0}
 .experience-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bcc9ce;border-left:1px solid #bcc9ce}
 .experience-grid article{min-height:190px;padding:30px;border-right:1px solid #bcc9ce;border-bottom:1px solid #bcc9ce;display:flex;flex-direction:column;justify-content:space-between;background:var(--soft)}
 .experience-grid h3{font-family:var(--serif);font-size:clamp(24px,2vw,32px);line-height:1.25;margin:28px 0 0}
