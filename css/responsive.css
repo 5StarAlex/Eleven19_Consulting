@@ -29,6 +29,26 @@
   .primary-nav{top:112px}
 }
 
+@media(max-width:900px){
+  :root{--header:93px}
+  html{scroll-padding-top:var(--header)}
+  [id]{scroll-margin-top:var(--header)}
+  .site-header{height:var(--header);min-height:var(--header)}
+  .brand{flex-basis:173px;width:173px}
+  .primary-nav{top:var(--header)}
+  .experience-action-heading{grid-template-columns:1fr;gap:18px;align-items:start}
+  .experience-action-grid{grid-template-columns:1fr 1fr}
+  .impact-reference{grid-template-columns:1fr}
+  .impact-reference>figure{min-height:380px;max-height:520px}
+  .impact-reference>div{padding:34px 0 0}
+}
+@media(max-width:640px){
+  :root{--header:84px}
+  .brand{flex-basis:143px;width:143px}
+  .experience-action-grid{grid-template-columns:1fr}
+  .experience-action-grid article,.experience-action-grid article>img{min-height:210px}
+}
+
 @media(max-width:900px){.founder-portrait{width:min(100%,520px);min-height:520px;box-shadow:12px 12px 0 var(--champagne)}.founder-portrait img{min-height:520px}}
 @media(max-width:640px){.founder-portrait{min-height:410px}.founder-portrait img{min-height:410px}.founder-portrait::after{inset:12px}}
 
