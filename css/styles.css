@@ -128,7 +128,6 @@ html{scroll-padding-top:180px}
 .experience-intro>p:last-child{font-size:18px;line-height:1.75;color:var(--muted);padding-top:14px}
 .experience-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bcc9ce;border-left:1px solid #bcc9ce}
 .experience-grid article{min-height:190px;padding:30px;border-right:1px solid #bcc9ce;border-bottom:1px solid #bcc9ce;display:flex;flex-direction:column;justify-content:space-between;background:var(--soft)}
-.experience-grid span{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dark)}
 .experience-grid h3{font-family:var(--serif);font-size:clamp(24px,2vw,32px);line-height:1.25;margin:28px 0 0}
 .experience-mark{height:72px;display:flex;align-items:center;gap:12px;margin-bottom:34px;color:var(--navy);transition:transform .25s ease,color .25s ease}
 .experience-mark b{width:52px;height:52px;border:2px solid currentColor;display:grid;place-items:center;font-family:var(--serif);font-size:28px;font-weight:400;line-height:1}
