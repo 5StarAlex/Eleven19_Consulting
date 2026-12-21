@@ -29,6 +29,9 @@
   .primary-nav{top:112px}
 }
 
+@media(max-width:900px){.founder-portrait{width:min(100%,520px);min-height:520px;box-shadow:12px 12px 0 var(--champagne)}.founder-portrait img{min-height:520px}}
+@media(max-width:640px){.founder-portrait{min-height:410px}.founder-portrait img{min-height:410px}.founder-portrait::after{inset:12px}}
+
 /* Final banner/anchor dimensions and Industries layouts. */
 @media(max-width:900px){
   html{scroll-padding-top:104px}
