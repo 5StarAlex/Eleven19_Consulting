@@ -140,6 +140,10 @@ html{scroll-padding-top:180px}
 .mark-truehomes{gap:0;font-size:24px}.mark-truehomes strong,.mark-truehomes b{font-size:24px;letter-spacing:-.05em}.mark-truehomes b{width:auto;height:auto;border:0;color:#d8792a;font-family:var(--sans);font-weight:700}
 .mark-cats b{border-radius:50%;border-color:#2b73a7;color:#2b73a7;font-family:var(--sans);font-weight:800}.mark-cats strong{color:#225b85;font-style:italic}
 .mark-housing b{background:var(--champagne);color:var(--navy);font-size:34px}
+.experience-mark-image{height:96px;margin-top:-12px;margin-bottom:22px}
+.experience-mark-image img{display:block;width:auto;height:88px;max-width:150px;object-fit:contain;object-position:left center}
+.mark-nonprofit b{border-radius:50%;background:var(--champagne);font-family:var(--sans);font-weight:700}
+.mark-nonprofit strong{font-size:16px;line-height:1.25;letter-spacing:.08em}
 @media(prefers-reduced-motion:reduce){.experience-mark{transition:none}.experience-grid article:hover .experience-mark{transform:none}}
 .experience-note{font-size:16px;color:var(--muted);margin:24px 0 0}
 .sector-detail{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(50px,8vw,130px);background:var(--cream)}
