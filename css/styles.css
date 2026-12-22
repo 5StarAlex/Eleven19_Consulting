@@ -171,7 +171,8 @@ html{scroll-padding-top:var(--header)}
 .mark-afrotech{gap:0}.mark-afrotech strong,.mark-afrotech b{font-size:22px;letter-spacing:-.03em}.mark-afrotech b{width:auto;height:auto;border:0;background:var(--navy);color:#fff;padding:9px}.mark-afrotech strong{padding:9px;background:#e7b642;color:var(--navy)}
 .mark-naacp b{border-radius:50%;background:#f4cf39;color:#163f72;border-color:#163f72;font-family:var(--sans);font-weight:800}
 .mark-naacp strong{color:#163f72;font-weight:800;letter-spacing:.08em}
-.mark-truehomes{gap:0;font-size:24px}.mark-truehomes strong,.mark-truehomes b{font-size:24px;letter-spacing:-.05em}.mark-truehomes b{width:auto;height:auto;border:0;color:#d8792a;font-family:var(--sans);font-weight:700}
+.mark-truehomes{gap:0;background:url('../assets/logos/truehomes.png') center/contain no-repeat;font-size:0}
+.mark-truehomes strong,.mark-truehomes b{visibility:hidden}
 .mark-cats b{border-radius:50%;border-color:#2b73a7;color:#2b73a7;font-family:var(--sans);font-weight:800}.mark-cats strong{color:#225b85;font-style:italic}
 .mark-housing b{background:var(--champagne);color:var(--navy);font-size:34px}
 .experience-mark-image{height:96px;margin-top:-12px;margin-bottom:22px}
