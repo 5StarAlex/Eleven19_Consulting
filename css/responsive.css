@@ -127,19 +127,20 @@
 
 /* Final mobile brand ratio and sticky-header-safe anchor offsets. */
 @media(max-width:900px){
-  html{scroll-padding-top:142px}
-  [id]{scroll-margin-top:142px}
-  .site-header{height:124px;min-height:124px}
-  .brand{flex:0 0 230px;width:230px;height:auto;aspect-ratio:2/1}
+  :root{--header:93px}
+  html{scroll-padding-top:93px}
+  [id]{scroll-margin-top:93px}
+  .site-header{height:93px;min-height:93px}
+  .brand{flex:0 0 173px;width:173px;height:auto;aspect-ratio:2/1}
   .brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain}
-  .primary-nav{top:124px}
+  .primary-nav{top:93px}
 }
 @media(max-width:640px){
-  html{scroll-padding-top:130px}
-  [id]{scroll-margin-top:130px}
-  :root{--header:112px}
-  .site-header{height:112px;min-height:112px}
-  .brand{flex-basis:190px;width:190px;aspect-ratio:2/1}
+  html{scroll-padding-top:84px}
+  [id]{scroll-margin-top:84px}
+  :root{--header:84px}
+  .site-header{height:84px;min-height:84px}
+  .brand{flex-basis:143px;width:143px;aspect-ratio:2/1}
   .brand img{aspect-ratio:2/1}
-  .primary-nav{top:112px}
+  .primary-nav{top:84px}
 }
