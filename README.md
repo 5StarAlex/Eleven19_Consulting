@@ -68,8 +68,8 @@ The API limits request size, field length and rate, validates and sanitizes all 
 - No standalone professional photographs or approved founder portrait were present. The two approved illustrative images embedded in the homepage reference were extracted as individual assets and remain labeled illustrative. The founder-photo placeholder is preserved.
 - The supplied logo PDF was rendered to a transparent-looking web image crop. Replace it with an official original SVG/high-resolution logo when available.
 - Bodoni Moda and Montserrat are loaded from Google Fonts because no original font files were supplied.
-- Founder LinkedIn, Instagram and privacy-policy URLs were not supplied and are not fabricated.
-- The supplied professional metrics are explicitly attributed to the founder's collective experience and marked for final confirmation before publication.
+- Sierra Heyward's confirmed LinkedIn profile is linked on the homepage. Instagram and privacy-policy URLs remain pending.
+- The confirmed professional metrics are explicitly attributed to the founder's collective experience.
 
 ## Troubleshooting
 
