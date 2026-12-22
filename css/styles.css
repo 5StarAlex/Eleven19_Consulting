@@ -260,13 +260,16 @@ html{scroll-padding-top:120px}
 .brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain}
 .footer-brand img{aspect-ratio:2/1}
 
-/* Draw CTA arrows with CSS so mobile platforms cannot substitute emoji glyphs. */
-.button>span[aria-hidden="true"]{position:relative;display:inline-block;width:15px;height:15px;flex:0 0 15px;font-size:0;line-height:0}
-.button>span[aria-hidden="true"]::before,.service-list a>b::before{content:"";position:absolute;top:1px;right:1px;width:9px;height:9px;border-top:2px solid currentColor;border-right:2px solid currentColor}
-.button>span[aria-hidden="true"]::after,.service-list a>b::after{content:"";position:absolute;top:8px;right:1px;width:14px;height:2px;background:currentColor;transform:rotate(-45deg);transform-origin:right center}
-.service-list a>b{position:relative;font-size:0}
-.service-list a>b::before{top:9px;right:9px;width:8px;height:8px}
-.service-list a>b::after{top:17px;right:9px;width:12px}
+/* Retain the approved font arrow on desktop; prevent emoji substitution only
+   on touch-size layouts by drawing the same mark with CSS. */
+@media(max-width:900px){
+  .button>span[aria-hidden="true"]{position:relative;display:inline-block;width:15px;height:15px;flex:0 0 15px;font-size:0;line-height:0}
+  .button>span[aria-hidden="true"]::before,.service-list a>b::before{content:"";position:absolute;top:1px;right:1px;width:9px;height:9px;border-top:2px solid currentColor;border-right:2px solid currentColor}
+  .button>span[aria-hidden="true"]::after,.service-list a>b::after{content:"";position:absolute;top:8px;right:1px;width:14px;height:2px;background:currentColor;transform:rotate(-45deg);transform-origin:right center}
+  .service-list a>b{position:relative;font-size:0}
+  .service-list a>b::before{top:9px;right:9px;width:8px;height:8px}
+  .service-list a>b::after{top:17px;right:9px;width:12px}
+}
 @media(max-width:1100px) and (min-width:901px){
   html{scroll-padding-top:102px}
   [id]{scroll-margin-top:102px}
