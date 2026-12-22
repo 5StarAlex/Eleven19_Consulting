@@ -263,12 +263,9 @@ html{scroll-padding-top:120px}
 /* Retain the approved font arrow on desktop; prevent emoji substitution only
    on touch-size layouts by drawing the same mark with CSS. */
 @media(max-width:900px){
-  .button>span[aria-hidden="true"]{position:relative;display:inline-block;width:15px;height:15px;flex:0 0 15px;font-size:0;line-height:0}
-  .button>span[aria-hidden="true"]::before,.service-list a>b::before{content:"";position:absolute;top:1px;right:1px;width:9px;height:9px;border-top:2px solid currentColor;border-right:2px solid currentColor}
-  .button>span[aria-hidden="true"]::after,.service-list a>b::after{content:"";position:absolute;top:8px;right:1px;width:14px;height:2px;background:currentColor;transform:rotate(-45deg);transform-origin:right center}
+  .button>span[aria-hidden="true"]{display:inline-block;width:16px;height:16px;flex:0 0 16px;font-size:0;line-height:0;background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 13 13 3M6 3h7v7'/%3E%3C/svg%3E") center/16px 16px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 13 13 3M6 3h7v7'/%3E%3C/svg%3E") center/16px 16px no-repeat}
   .service-list a>b{position:relative;font-size:0}
-  .service-list a>b::before{top:9px;right:9px;width:8px;height:8px}
-  .service-list a>b::after{top:17px;right:9px;width:12px}
+  .service-list a>b::before{content:"";position:absolute;inset:9px;background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 13 13 3M6 3h7v7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 13 13 3M6 3h7v7'/%3E%3C/svg%3E") center/contain no-repeat}
 }
 @media(max-width:1100px) and (min-width:901px){
   html{scroll-padding-top:102px}
