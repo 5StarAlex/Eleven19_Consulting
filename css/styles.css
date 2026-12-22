@@ -102,6 +102,7 @@ html{scroll-padding-top:180px}
 .brand{flex:0 0 300px;width:300px;height:auto;aspect-ratio:2/1;overflow:visible}
 .brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;object-position:left center}
 .footer-brand img{aspect-ratio:2/1;object-fit:contain;object-position:left center}
+.footer-brand{display:flex;align-items:center;justify-content:center}
 
 @media(max-width:1100px) and (min-width:901px){
   html{scroll-padding-top:154px}
@@ -178,6 +179,8 @@ html{scroll-padding-top:var(--header)}
 .experience-mark-image{height:96px;margin-top:-12px;margin-bottom:22px}
 .experience-mark-image img{display:block;width:auto;height:88px;max-width:150px;object-fit:contain;object-position:center}
 .experience-mark-image-wide img{width:min(100%,210px);height:auto;max-height:88px}
+.experience-mark-text{height:96px;margin-top:-12px;margin-bottom:22px;text-align:center}
+.experience-mark-text strong{font-size:clamp(16px,1.5vw,22px);line-height:1.25;letter-spacing:.08em}
 .mark-nonprofit b{border-radius:50%;background:var(--champagne);font-family:var(--sans);font-weight:700}
 .mark-nonprofit strong{font-size:16px;line-height:1.25;letter-spacing:.08em}
 @media(prefers-reduced-motion:reduce){.experience-mark{transition:none}.experience-grid article:hover .experience-mark{transform:none}}
