@@ -151,11 +151,11 @@ html{scroll-padding-top:var(--header)}
 .founder-portrait+div{align-self:center}
 
 /* Industries and selected experience */
-.industries-page-hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:520px;background:var(--navy-deep);color:#fff}
-.industries-page-hero>div{display:flex;flex-direction:column;justify-content:center;padding:70px var(--gutter)}
+.industries-page-hero{display:grid;grid-template-columns:55% 45%;height:460px;min-height:460px;background:var(--navy-deep);color:#fff;overflow:hidden}
+.industries-page-hero>div{display:flex;flex-direction:column;justify-content:flex-start;padding:62px 48px 44px clamp(54px,6vw,92px)}
 .industries-page-hero h1{font-size:clamp(44px,4vw,68px);margin-bottom:24px}
 .industries-page-hero>div>p:last-child{max-width:720px;font-size:20px;line-height:1.7;color:#d9e3e7}
-.industries-page-hero figure{margin:0;min-width:0;overflow:hidden}
+.industries-page-hero figure{margin:0;min-width:0;height:460px;overflow:hidden}
 .industries-page-hero img{width:100%;height:100%;object-fit:cover}
 .experience-section{background:#fff}
 .experience-intro{display:grid;grid-template-columns:1fr 1.05fr;gap:90px;align-items:start;margin-bottom:52px}

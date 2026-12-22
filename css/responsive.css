@@ -59,8 +59,8 @@
   .site-header{height:104px;min-height:104px}
   .brand{flex-basis:190px;width:190px}
   .primary-nav{top:104px}
-  .industries-page-hero{grid-template-columns:1fr;min-height:auto}
-  .industries-page-hero>div{min-height:430px;padding:64px var(--gutter)}
+  .industries-page-hero{grid-template-columns:1fr;height:auto;min-height:auto;overflow:visible}
+  .industries-page-hero>div{min-height:380px;padding:48px var(--gutter) 44px}
   .industries-page-hero figure{height:380px}
   .experience-intro,.sector-detail{grid-template-columns:1fr;gap:30px}
   .experience-grid{grid-template-columns:1fr 1fr}
@@ -72,7 +72,7 @@
   .site-header{height:92px;min-height:92px}
   .brand{flex-basis:160px;width:160px}
   .primary-nav{top:92px}
-  .industries-page-hero>div{min-height:410px;padding:54px var(--gutter)}
+  .industries-page-hero>div{min-height:360px;padding:44px var(--gutter) 40px}
   .industries-page-hero h1{font-size:clamp(38px,10vw,48px)}
   .industries-page-hero>div>p:last-child{font-size:18px}
   .industries-page-hero figure{height:320px}
