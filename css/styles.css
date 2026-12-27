@@ -260,7 +260,8 @@ html{scroll-padding-top:92px}
 [id]{scroll-margin-top:92px}
 .site-header{height:92px;min-height:92px}
 .brand{flex:0 0 190px;width:190px;height:58px;aspect-ratio:auto;overflow:hidden}
-.brand img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center}
+.brand{background:url("../assets/logos/eleven19-logo.svg?v=20261219-8") center 52%/118% auto no-repeat}
+.brand img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:left center;opacity:0}
 .footer-brand img{aspect-ratio:2/1}
 
 /* Retain the approved font arrow on desktop; prevent emoji substitution only
