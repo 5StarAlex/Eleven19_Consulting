@@ -144,3 +144,5 @@
   .brand img{aspect-ratio:2/1}
   .primary-nav{top:84px}
 }
+
+@media(max-width:640px){.service-list li>div{min-height:105px}}
