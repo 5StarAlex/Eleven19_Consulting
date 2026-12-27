@@ -127,22 +127,22 @@
 
 /* Final mobile brand ratio and sticky-header-safe anchor offsets. */
 @media(max-width:900px){
-  :root{--header:93px}
-  html{scroll-padding-top:93px}
-  [id]{scroll-margin-top:93px}
-  .site-header{height:93px;min-height:93px}
-  .brand{flex:0 0 173px;width:173px;height:auto;aspect-ratio:2/1}
+  :root{--header:82px}
+  html{scroll-padding-top:82px}
+  [id]{scroll-margin-top:82px}
+  .site-header{height:82px;min-height:82px}
+  .brand{flex:0 0 158px;width:158px;height:auto;aspect-ratio:2/1}
   .brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain}
-  .primary-nav{top:93px}
+  .primary-nav{top:82px}
 }
 @media(max-width:640px){
-  html{scroll-padding-top:84px}
-  [id]{scroll-margin-top:84px}
-  :root{--header:84px}
-  .site-header{height:84px;min-height:84px}
-  .brand{flex-basis:143px;width:143px;aspect-ratio:2/1}
+  html{scroll-padding-top:76px}
+  [id]{scroll-margin-top:76px}
+  :root{--header:76px}
+  .site-header{height:76px;min-height:76px}
+  .brand{flex-basis:145px;width:145px;aspect-ratio:2/1}
   .brand img{aspect-ratio:2/1}
-  .primary-nav{top:84px}
+  .primary-nav{top:76px}
 }
 
 @media(max-width:640px){.service-list li>div{min-height:105px}}
