@@ -23,7 +23,7 @@ h2{font-size:clamp(2rem,3vw,3.25rem)}
 .who h2{font-size:clamp(2.15rem,3.1vw,3.35rem);line-height:1.25}
 .site-footer,.contact-section{padding-left:var(--gutter);padding-right:var(--gutter)}
 .services-hero>div:first-child{padding-left:var(--gutter);padding-right:5vw}
-.services-hero h1{font-size:clamp(2.65rem,4vw,4.2rem);line-height:1.2}
+.services-hero h1{font-size:clamp(2.45rem,3.5vw,3.75rem);line-height:1.12;max-width:680px}
 .contact-intro h2{font-size:clamp(2.25rem,3.2vw,3.25rem)}
 
 /* Full-width desktop composition */
@@ -256,11 +256,11 @@ body{font-size:18px;line-height:1.7}
 }
 
 /* Final compact header alignment and desktop anchor offsets. */
-html{scroll-padding-top:96px}
-[id]{scroll-margin-top:96px}
-.site-header{height:96px;min-height:96px}
-.brand{flex:0 0 200px;width:200px;height:auto;aspect-ratio:2/1}
-.brand img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain}
+html{scroll-padding-top:92px}
+[id]{scroll-margin-top:92px}
+.site-header{height:92px;min-height:92px}
+.brand{flex:0 0 190px;width:190px;height:58px;aspect-ratio:auto;overflow:hidden}
+.brand img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center}
 .footer-brand img{aspect-ratio:2/1}
 
 /* Retain the approved font arrow on desktop; prevent emoji substitution only
@@ -271,10 +271,10 @@ html{scroll-padding-top:96px}
   .service-list a>b::before{content:"";position:absolute;inset:9px;background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 13 13 3M6 3h7v7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 13 13 3M6 3h7v7'/%3E%3C/svg%3E") center/contain no-repeat}
 }
 @media(max-width:1100px) and (min-width:901px){
-  html{scroll-padding-top:90px}
-  [id]{scroll-margin-top:90px}
-  .site-header{height:90px;min-height:90px}
-  .brand{flex-basis:180px;width:180px;aspect-ratio:2/1}
+  html{scroll-padding-top:86px}
+  [id]{scroll-margin-top:86px}
+  .site-header{height:86px;min-height:86px}
+  .brand{flex-basis:175px;width:175px;height:53px;aspect-ratio:auto}
 }
 
 .form-field label span{color:#e8c669}
